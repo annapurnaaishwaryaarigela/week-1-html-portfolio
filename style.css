@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f3ff;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #6c4ab6, #a084dc);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Main Content */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+h2 {
+    color: #6c4ab6;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e5dafa;
+    padding-bottom: 10px;
+}
+
+/* About */
+#about p {
+    font-size: 16px;
+}
+
+/* Skills */
+#skills ul {
+    padding-left: 25px;
+}
+
+#skills li {
+    margin-bottom: 10px;
+}
+
+/* Projects */
+#projects {
+    text-align: center;
+}
+
+#projects h2 {
+    text-align: left;
+}
+
+#projects article {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    background: #f3edff;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#projects article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(108,74,182,0.2);
+}
+
+article h3 {
+    color: #6c4ab6;
+    margin-bottom: 10px;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #a084dc;
+    border-color: transparent;
+}
+
+button {
+    background: #6c4ab6;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #4b2e83;
+}
+
+/* Footer */
+footer {
+    background: #34204f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    #projects article {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    main {
+        padding: 12px;
+    }
+}
